@@ -1,0 +1,3 @@
+# Signs dev builds so macOS remembers Keychain permission between them.
+[target.'cfg(target_os = "macos")']
+runner = "scripts/run-signed.sh"

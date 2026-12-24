@@ -1,0 +1,412 @@
+{
+    "advisories": {
+        "guzzlehttp/guzzle": [
+            {
+                "advisoryId": "PKSA-m2sm-vwsc-j9wy",
+                "packageName": "guzzlehttp/guzzle",
+                "affectedVersions": ">=7.0.0,<7.19.1|>=8.0.0,<8.8.1",
+                "title": "Proxy request header used as the HTTP proxy on CLI application servers in guzzlehttp/guzzle",
+                "cve": null,
+                "link": "https://github.com/guzzle/guzzle/security/advisories/GHSA-jxpx-53gf-mvvw",
+                "reportedAt": "2026-12-17T00:48:11+00:00",
+                "sources": [
+                    {
+                        "name": "GitHubRepository",
+                        "remoteId": "GHSA-jxpx-53gf-mvvw"
+                    }
+                ],
+                "severity": "high"
+            },
+            {
+                "advisoryId": "PKSA-3vmw-783p-b41f",
+                "packageName": "guzzlehttp/guzzle",
+                "affectedVersions": "<7.17.4|>=8.0.0,<8.6.4",
+                "title": "Response header lines misread as separate headers in guzzlehttp/guzzle",
+                "cve": null,
+                "link": "https://github.com/guzzle/guzzle/security/advisories/GHSA-q8xj-qg45-4pvq",
+                "reportedAt": "2026-12-07T03:07:02+00:00",
+                "sources": [
+                    {
+                        "name": "GitHubRepository",
+                        "remoteId": "GHSA-q8xj-qg45-4pvq"
+                    }
+                ],
+                "severity": "low"
+            },
+            {
+                "advisoryId": "PKSA-qbjw-g7cw-56zd",
+                "packageName": "guzzlehttp/guzzle",
+                "affectedVersions": ">=7.3.0,<7.17.1|>=8.0.0,<8.6.1",
+                "title": "Proxy credentials disclosed to tunneled origins by the stream handler in guzzlehttp/guzzle",
+                "cve": null,
+                "link": "https://github.com/guzzle/guzzle/security/advisories/GHSA-fhrc-5gm6-wm85",
+                "reportedAt": "2026-12-01T16:52:08+00:00",
+                "sources": [
+                    {
+                        "name": "GitHubRepository",
+                        "remoteId": "GHSA-fhrc-5gm6-wm85"
+                    }
+                ],
+                "severity": "low"
+            },
+            {
+                "advisoryId": "PKSA-3rbx-zm6m-g9fw",
+                "packageName": "guzzlehttp/guzzle",
+                "affectedVersions": "<7.16.5|>=8.0.0,<8.5.4",
+                "title": "Malformed proxy URL can silently bypass the configured proxy in guzzlehttp/guzzle",
+                "cve": null,
+                "link": "https://github.com/guzzle/guzzle/security/advisories/GHSA-q8h8-pjjq-cq2h",
+                "reportedAt": "2026-11-20T23:19:17+00:00",
+                "sources": [
+                    {
+                        "name": "GitHubRepository",
+                        "remoteId": "GHSA-q8h8-pjjq-cq2h"
+                    }
+                ],
+                "severity": "medium"
+            },
+            {
+                "advisoryId": "PKSA-ts7w-qjfc-3p2g",
+                "packageName": "guzzlehttp/guzzle",
+                "affectedVersions": "<7.16.3",
+                "title": "Malformed bracketed host can bypass host-based checks in guzzlehttp/guzzle",
+                "cve": null,
+                "link": "https://github.com/guzzle/guzzle/security/advisories/GHSA-hpvq-6rrx-pc47",
+                "reportedAt": "2026-11-17T16:27:11+00:00",
+                "sources": [
+                    {
+                        "name": "GitHubRepository",
+                        "remoteId": "GHSA-hpvq-6rrx-pc47"
+                    }
+                ],
+                "severity": "medium"
+            },
+            {
+                "advisoryId": "PKSA-w3q2-571g-f8mk",
+                "packageName": "guzzlehttp/guzzle",
+                "affectedVersions": "<7.16.3|>=8.0.0,<8.5.2",
+                "title": "URI fragments disclosed in stream handler request targets in guzzlehttp/guzzle",
+                "cve": null,
+                "link": "https://github.com/guzzle/guzzle/security/advisories/GHSA-gqx6-m769-3x35",
+                "reportedAt": "2026-11-17T16:27:07+00:00",
+                "sources": [
+                    {
+                        "name": "GitHubRepository",
+                        "remoteId": "GHSA-gqx6-m769-3x35"
+                    }
+                ],
+                "severity": "low"
+            },
+            {
+                "advisoryId": "PKSA-cnw1-2ytm-cgr8",
+                "packageName": "guzzlehttp/guzzle",
+                "affectedVersions": "<7.15.2|>=8.0.0,<8.0.1",
+                "title": "Noncanonical cookie domain keeps subdomain scope in guzzlehttp/guzzle",
+                "cve": "CVE-2026-69245",
+                "link": "https://github.com/guzzle/guzzle/security/advisories/GHSA-f7vp-7xgx-4w4r",
+                "reportedAt": "2026-07-26T23:29:38+00:00",
+                "sources": [
+                    {
+                        "name": "GitHub",
+                        "remoteId": "GHSA-f7vp-7xgx-4w4r"
+                    },
+                    {
+                        "name": "GitHubRepository",
+                        "remoteId": "GHSA-f7vp-7xgx-4w4r"
+                    }
+                ],
+                "severity": "medium"
+            },
+            {
+                "advisoryId": "PKSA-gcrk-3vtt-1r14",
+                "packageName": "guzzlehttp/guzzle",
+                "affectedVersions": "<7.15.2|>=8.0.0,<8.0.1",
+                "title": "Noncanonical host can bypass host-based checks in guzzlehttp/guzzle",
+                "cve": "CVE-2026-69246",
+                "link": "https://github.com/guzzle/guzzle/security/advisories/GHSA-v5mv-p594-2x33",
+                "reportedAt": "2026-07-26T23:29:34+00:00",
+                "sources": [
+                    {
+                        "name": "GitHub",
+                        "remoteId": "GHSA-v5mv-p594-2x33"
+                    },
+                    {
+                        "name": "GitHubRepository",
+                        "remoteId": "GHSA-v5mv-p594-2x33"
+                    }
+                ],
+                "severity": "high"
+            },
+            {
+                "advisoryId": "PKSA-qxvb-2bpp-dnk6",
+                "packageName": "guzzlehttp/guzzle",
+                "affectedVersions": "<7.15.1",
+                "title": "Host-only cookie scope is not preserved in guzzlehttp/guzzle",
+                "cve": "CVE-2026-67355",
+                "link": "https://github.com/guzzle/guzzle/security/advisories/GHSA-wm3w-8rrp-j577",
+                "reportedAt": "2026-07-18T11:26:02+00:00",
+                "sources": [
+                    {
+                        "name": "GitHub",
+                        "remoteId": "GHSA-wm3w-8rrp-j577"
+                    },
+                    {
+                        "name": "GitHubRepository",
+                        "remoteId": "GHSA-wm3w-8rrp-j577"
+                    }
+                ],
+                "severity": "medium"
+            },
+            {
+                "advisoryId": "PKSA-fy2t-3c5f-827y",
+                "packageName": "guzzlehttp/guzzle",
+                "affectedVersions": "<7.15.1",
+                "title": "URI fragments disclosed in redirect Referer headers in guzzlehttp/guzzle",
+                "cve": "CVE-2026-67354",
+                "link": "https://github.com/guzzle/guzzle/security/advisories/GHSA-h95v-h523-3mw8",
+                "reportedAt": "2026-07-18T11:25:58+00:00",
+                "sources": [
+                    {
+                        "name": "GitHub",
+                        "remoteId": "GHSA-h95v-h523-3mw8"
+                    },
+                    {
+                        "name": "GitHubRepository",
+                        "remoteId": "GHSA-h95v-h523-3mw8"
+                    }
+                ],
+                "severity": "medium"
+            },
+            {
+                "advisoryId": "PKSA-bbs6-q5q9-f3t4",
+                "packageName": "guzzlehttp/guzzle",
+                "affectedVersions": "<7.15.1",
+                "title": "Unbounded response cookies risk denial of service in guzzlehttp/guzzle",
+                "cve": "CVE-2026-67353",
+                "link": "https://github.com/guzzle/guzzle/security/advisories/GHSA-f283-ghqc-fg79",
+                "reportedAt": "2026-07-18T11:25:55+00:00",
+                "sources": [
+                    {
+                        "name": "GitHub",
+                        "remoteId": "GHSA-f283-ghqc-fg79"
+                    },
+                    {
+                        "name": "GitHubRepository",
+                        "remoteId": "GHSA-f283-ghqc-fg79"
+                    }
+                ],
+                "severity": "medium"
+            },
+            {
+                "advisoryId": "PKSA-pwsk-hy21-4gby",
+                "packageName": "guzzlehttp/guzzle",
+                "affectedVersions": "<7.14.2",
+                "title": "Proxy-Authorization headers can be sent to origin servers in guzzlehttp/guzzle",
+                "cve": "CVE-2026-67339",
+                "link": "https://github.com/guzzle/guzzle/security/advisories/GHSA-94pj-82f3-465w",
+                "reportedAt": "2026-07-14T18:17:49+00:00",
+                "sources": [
+                    {
+                        "name": "GitHub",
+                        "remoteId": "GHSA-94pj-82f3-465w"
+                    },
+                    {
+                        "name": "GitHubRepository",
+                        "remoteId": "GHSA-94pj-82f3-465w"
+                    }
+                ],
+                "severity": "medium"
+            },
+            {
+                "advisoryId": "PKSA-bcdd-5xc7-gwfb",
+                "packageName": "guzzlehttp/guzzle",
+                "affectedVersions": "<7.12.3",
+                "title": "Cookie Disclosure and Injection via IP-Address Domains in guzzlehttp/guzzle",
+                "cve": "CVE-2026-59883",
+                "link": "https://github.com/guzzle/guzzle/security/advisories/GHSA-g446-98w2-8p5w",
+                "reportedAt": "2026-06-23T15:29:54+00:00",
+                "sources": [
+                    {
+                        "name": "GitHub",
+                        "remoteId": "GHSA-g446-98w2-8p5w"
+                    },
+                    {
+                        "name": "GitHubRepository",
+                        "remoteId": "GHSA-g446-98w2-8p5w"
+                    }
+                ],
+                "severity": "medium"
+            },
+            {
+                "advisoryId": "PKSA-93qv-9n9h-6k6p",
+                "packageName": "guzzlehttp/guzzle",
+                "affectedVersions": "<7.12.1",
+                "title": "Dot-only cookie domains match all hosts",
+                "cve": "CVE-2026-55767",
+                "link": "https://github.com/guzzle/guzzle/security/advisories/GHSA-cwxw-98qj-8qjx",
+                "reportedAt": "2026-06-18T14:12:49+00:00",
+                "sources": [
+                    {
+                        "name": "GitHub",
+                        "remoteId": "GHSA-cwxw-98qj-8qjx"
+                    },
+                    {
+                        "name": "GitHubRepository",
+                        "remoteId": "GHSA-cwxw-98qj-8qjx"
+                    },
+                    {
+                        "name": "FriendsOfPHP/security-advisories",
+                        "remoteId": "guzzlehttp/guzzle/CVE-2026-55767.yaml"
+                    }
+                ],
+                "severity": "medium"
+            },
+            {
+                "advisoryId": "PKSA-k22t-f949-t9g6",
+                "packageName": "guzzlehttp/guzzle",
+                "affectedVersions": "<7.12.1",
+                "title": "Silent HTTPS proxy downgrade to cleartext",
+                "cve": "CVE-2026-55568",
+                "link": "https://github.com/guzzle/guzzle/security/advisories/GHSA-wpwq-4j6v-78m3",
+                "reportedAt": "2026-06-18T14:12:49+00:00",
+                "sources": [
+                    {
+                        "name": "GitHub",
+                        "remoteId": "GHSA-wpwq-4j6v-78m3"
+                    },
+                    {
+                        "name": "GitHubRepository",
+                        "remoteId": "GHSA-wpwq-4j6v-78m3"
+                    },
+                    {
+                        "name": "FriendsOfPHP/security-advisories",
+                        "remoteId": "guzzlehttp/guzzle/CVE-2026-55568.yaml"
+                    }
+                ],
+                "severity": "medium"
+            },
+            {
+                "advisoryId": "PKSA-yfw5-9gnj-n2c7",
+                "packageName": "guzzlehttp/guzzle",
+                "affectedVersions": ">=7,<7.4.5|>=4,<6.5.8",
+                "title": "Change in port should be considered a change in origin",
+                "cve": "CVE-2022-31091",
+                "link": "https://github.com/guzzle/guzzle/security/advisories/GHSA-q559-8m2m-g699",
+                "reportedAt": "2022-06-20T22:16:07+00:00",
+                "sources": [
+                    {
+                        "name": "GitHub",
+                        "remoteId": "GHSA-q559-8m2m-g699"
+                    },
+                    {
+                        "name": "GitHubRepository",
+                        "remoteId": "GHSA-q559-8m2m-g699"
+                    },
+                    {
+                        "name": "FriendsOfPHP/security-advisories",
+                        "remoteId": "guzzlehttp/guzzle/CVE-2022-31091.yaml"
+                    }
+                ],
+                "severity": "high"
+            },
+            {
+                "advisoryId": "PKSA-k1b4-kshy-xgbh",
+                "packageName": "guzzlehttp/guzzle",
+                "affectedVersions": ">=7,<7.4.5|>=4,<6.5.8",
+                "title": "CURLOPT_HTTPAUTH option not cleared on change of origin",
+                "cve": "CVE-2022-31090",
+                "link": "https://github.com/guzzle/guzzle/security/advisories/GHSA-25mq-v84q-4j7r",
+                "reportedAt": "2022-06-20T22:16:07+00:00",
+                "sources": [
+                    {
+                        "name": "GitHub",
+                        "remoteId": "GHSA-25mq-v84q-4j7r"
+                    },
+                    {
+                        "name": "GitHubRepository",
+                        "remoteId": "GHSA-25mq-v84q-4j7r"
+                    },
+                    {
+                        "name": "FriendsOfPHP/security-advisories",
+                        "remoteId": "guzzlehttp/guzzle/CVE-2022-31090.yaml"
+                    }
+                ],
+                "severity": "high"
+            },
+            {
+                "advisoryId": "PKSA-2z36-j4q9-rsfy",
+                "packageName": "guzzlehttp/guzzle",
+                "affectedVersions": ">=7,<7.4.4|>=4,<6.5.7",
+                "title": "Fix failure to strip Authorization header on HTTP downgrade",
+                "cve": "CVE-2022-31043",
+                "link": "https://github.com/guzzle/guzzle/security/advisories/GHSA-w248-ffj2-4v5q",
+                "reportedAt": "2022-06-09T21:36:50+00:00",
+                "sources": [
+                    {
+                        "name": "GitHub",
+                        "remoteId": "GHSA-w248-ffj2-4v5q"
+                    },
+                    {
+                        "name": "GitHubRepository",
+                        "remoteId": "GHSA-w248-ffj2-4v5q"
+                    },
+                    {
+                        "name": "FriendsOfPHP/security-advisories",
+                        "remoteId": "guzzlehttp/guzzle/CVE-2022-31043.yaml"
+                    }
+                ],
+                "severity": "high"
+            },
+            {
+                "advisoryId": "PKSA-fvw5-9t6n-nwvr",
+                "packageName": "guzzlehttp/guzzle",
+                "affectedVersions": ">=7,<7.4.4|>=4,<6.5.7",
+                "title": "Failure to strip the Cookie header on change in host or HTTP downgrade",
+                "cve": "CVE-2022-31042",
+                "link": "https://github.com/guzzle/guzzle/security/advisories/GHSA-f2wf-25xc-69c9",
+                "reportedAt": "2022-06-09T21:36:50+00:00",
+                "sources": [
+                    {
+                        "name": "GitHub",
+                        "remoteId": "GHSA-f2wf-25xc-69c9"
+                    },
+                    {
+                        "name": "GitHubRepository",
+                        "remoteId": "GHSA-f2wf-25xc-69c9"
+                    },
+                    {
+                        "name": "FriendsOfPHP/security-advisories",
+                        "remoteId": "guzzlehttp/guzzle/CVE-2022-31042.yaml"
+                    }
+                ],
+                "severity": "high"
+            },
+            {
+                "advisoryId": "PKSA-6d8m-6kgw-18zr",
+                "packageName": "guzzlehttp/guzzle",
+                "affectedVersions": ">=7,<7.4.3|>=4,<6.5.6",
+                "title": "Cross-domain cookie leakage",
+                "cve": "CVE-2022-29248",
+                "link": "https://github.com/guzzle/guzzle/security/advisories/GHSA-cwmx-hcrq-mhc3",
+                "reportedAt": "2022-05-25T13:19:12+00:00",
+                "sources": [
+                    {
+                        "name": "GitHub",
+                        "remoteId": "GHSA-cwmx-hcrq-mhc3"
+                    },
+                    {
+                        "name": "GitHubRepository",
+                        "remoteId": "GHSA-cwmx-hcrq-mhc3"
+                    },
+                    {
+                        "name": "FriendsOfPHP/security-advisories",
+                        "remoteId": "guzzlehttp/guzzle/CVE-2022-29248.yaml"
+                    }
+                ],
+                "severity": "high"
+            }
+        ]
+    },
+    "abandoned": [],
+    "filter": []
+}
